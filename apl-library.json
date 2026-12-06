@@ -1,0 +1,20 @@
+{
+  "name": "tfds_nightly",
+  "package": "tfds-nightly",
+  "version": "1.0.0",
+  "title": "مكتبة tfds_nightly — مكتبة tensorflow_datasets للغة APL للغة APL",
+  "description": "مكتبة tensorflow_datasets للغة APL. كلمات عربية للغة APL تلف حزمة tensorflow_datasets.",
+  "entry": "tfds_nightly_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tfds-nightly"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tfds_nightly"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tfds_nightly"
+}
