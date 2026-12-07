@@ -2,7 +2,7 @@
   "name": "tfds_nightly",
   "package": "tfds-nightly",
   "version": "1.0.0",
-  "title": "مكتبة tfds_nightly — مكتبة tensorflow_datasets للغة APL للغة APL",
+  "title": "مكتبة tfds_nightly للغة APL",
   "description": "مكتبة tensorflow_datasets للغة APL. كلمات عربية للغة APL تلف حزمة tensorflow_datasets.",
   "entry": "tfds_nightly_funcs.py",
   "license": "PSF-2.0",
